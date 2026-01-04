@@ -1,0 +1,4 @@
+name : github actions repo
+on:
+push : 
+-main
